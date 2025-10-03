@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: recipe-search-service
+
+  elasticsearch:
+    uris: http://localhost:9200
+
+    indices:
+      creation:
+        enabled: false
+
+    client:
+      rest:
+        username: elastic
+        password: changeme
+
+server:
+  port: 8080
